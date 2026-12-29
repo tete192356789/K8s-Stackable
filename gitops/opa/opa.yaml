@@ -15,6 +15,14 @@ spec:
   clusterOperation:
     reconciliationPaused: false     # true = operator ไม่แตะ stacklet นี้ (ใช้ตอนอัปเกรด SDP)
     stopped: false                 # true = scale เป็น 0 (ใช้ตอน restore database)
+  objectOverrides:                 # ลบ pod เก่าก่อนสร้างใหม่ — ค่าเริ่มต้น (maxSurge 1) ต้องมี CPU ว่าง 250m ต่อ node ซึ่ง worker ไม่มี
+    - apiVersion: apps/v1
+      kind: DaemonSet
+      metadata: { name: opa-server-default, namespace: data-platform }
+      spec:
+        updateStrategy:
+          type: RollingUpdate
+          rollingUpdate: { maxSurge: 0, maxUnavailable: 1 }
   image:
     productVersion: 1.16.2
   clusterConfig:
