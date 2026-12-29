@@ -55,7 +55,7 @@ spec:
       default:
         replicas: 1
 ---
-apiVersion: trino.stackable.tech/v1alpha1
+apiVersion: trino.stackable.tech/v1alpha2
 kind: TrinoCatalog
 metadata:
   name: iceberg
@@ -65,12 +65,13 @@ metadata:
 spec:
   connector:
     iceberg:
-      metastore:
-        configMap: hive                 # discovery ConfigMap ที่ HiveCluster "hive" สร้างให้ (thrift://hive-metastore:9083)
+      catalog:
+        hiveMetastore:
+          configMap: hive               # discovery ConfigMap ที่ HiveCluster "hive" สร้างให้ (thrift://hive-metastore:9083)
       s3:
         reference: seaweedfs            # S3Connection จาก gitops/hive/s3.yaml
 ---
-apiVersion: trino.stackable.tech/v1alpha1
+apiVersion: trino.stackable.tech/v1alpha2
 kind: TrinoCatalog
 metadata:
   name: tpch
