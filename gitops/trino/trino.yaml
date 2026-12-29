@@ -1,4 +1,4 @@
-# Trino 481 (Stackable 26.11.0) — PoC
+# Trino 483 (Stackable 26.11.0) — PoC
 #   coordinator 1 + worker 1
 #   client ใช้ HTTPS :8443 (TLS ค่าเริ่มต้นของ operator, cert จาก SecretClass tls ของ secret-operator)
 #   ไม่ปิด TLS เพราะ (1) authentication บังคับต้องมี TLS (2) serverSecretClass: null ไม่รอดผ่าน Argo CD
@@ -18,7 +18,7 @@ spec:
     reconciliationPaused: false     # true = operator ไม่แตะ stacklet นี้ (ใช้ตอนอัปเกรด SDP)
     stopped: false                 # true = scale เป็น 0 (ใช้ตอน restore database)
   image:
-    productVersion: "481"
+    productVersion: "483"
   clusterConfig:
     catalogLabelSelector:
       matchLabels:
