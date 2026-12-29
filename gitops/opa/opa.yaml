@@ -1,4 +1,4 @@
-# OpaCluster "opa" (OPA 1.16.2, Stackable 26.7.0) — Trino ถาม OPA ทุกครั้งว่า user ทำ action นี้ได้ไหม
+# OpaCluster "opa" (OPA 1.16.2, Stackable 26.11.0) — Trino ถาม OPA ทุกครั้งว่า user ทำ action นี้ได้ไหม
 #   discovery ConfigMap: "opa" (key OPA = http://opa.data-platform.svc.cluster.local:8081/) — TrinoCluster อ้างชื่อนี้
 #   OPA รันเป็น DaemonSet (ทุก node) — Trino ถาม OPA บน node เดียวกัน
 #

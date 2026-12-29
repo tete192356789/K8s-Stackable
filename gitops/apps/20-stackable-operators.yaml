@@ -1,6 +1,6 @@
-# wave 20: Stackable operators 26.7.0 (Helm chart จาก oci.stackable.tech/sdp-charts)
+# wave 20: Stackable operators 26.11.0 (Helm chart จาก oci.stackable.tech/sdp-charts)
 # commons / secret / listener เป็นตัวบังคับ — product operator (hive, trino ...) เพิ่มทีละตัวตามที่ใช้
-# ทุกตัวต้องเป็น version เดียวกัน (release 26.7.0)
+# ทุกตัวต้องเป็น version เดียวกัน (release 26.11.0)
 apiVersion: argoproj.io/v1alpha1
 kind: Application
 metadata:
@@ -13,7 +13,7 @@ spec:
   source:
     repoURL: oci.stackable.tech/sdp-charts
     chart: commons-operator
-    targetRevision: 26.7.0
+    targetRevision: 26.11.0
   destination:
     server: https://kubernetes.default.svc
     namespace: stackable-operators
@@ -34,7 +34,7 @@ spec:
   source:
     repoURL: oci.stackable.tech/sdp-charts
     chart: secret-operator
-    targetRevision: 26.7.0
+    targetRevision: 26.11.0
   destination:
     server: https://kubernetes.default.svc
     namespace: stackable-operators
@@ -55,7 +55,7 @@ spec:
   source:
     repoURL: oci.stackable.tech/sdp-charts
     chart: listener-operator
-    targetRevision: 26.7.0
+    targetRevision: 26.11.0
   destination:
     server: https://kubernetes.default.svc
     namespace: stackable-operators
@@ -76,7 +76,7 @@ spec:
   source:
     repoURL: oci.stackable.tech/sdp-charts
     chart: hive-operator
-    targetRevision: 26.7.0
+    targetRevision: 26.11.0
   destination:
     server: https://kubernetes.default.svc
     namespace: stackable-operators
@@ -97,7 +97,7 @@ spec:
   source:
     repoURL: oci.stackable.tech/sdp-charts
     chart: trino-operator
-    targetRevision: 26.7.0
+    targetRevision: 26.11.0
   destination:
     server: https://kubernetes.default.svc
     namespace: stackable-operators
@@ -119,7 +119,7 @@ spec:
   source:
     repoURL: oci.stackable.tech/sdp-charts
     chart: opa-operator
-    targetRevision: 26.7.0
+    targetRevision: 26.11.0
   destination:
     server: https://kubernetes.default.svc
     namespace: stackable-operators
@@ -141,7 +141,7 @@ spec:
   source:
     repoURL: oci.stackable.tech/sdp-charts
     chart: superset-operator
-    targetRevision: 26.7.0
+    targetRevision: 26.11.0
   destination:
     server: https://kubernetes.default.svc
     namespace: stackable-operators
@@ -163,7 +163,7 @@ spec:
   source:
     repoURL: oci.stackable.tech/sdp-charts
     chart: airflow-operator
-    targetRevision: 26.7.0
+    targetRevision: 26.11.0
   destination:
     server: https://kubernetes.default.svc
     namespace: stackable-operators

@@ -1,6 +1,6 @@
 # OPA (Stackable) สำหรับตัดสินสิทธิ์ของ Trino — Argo CD เห็นไฟล์นี้แล้ว build ด้วย kustomize ให้เอง
 #   opa.yaml                 OpaCluster + user-info-fetcher (ดึง group จาก Keycloak) + CA ของ Keycloak
-#   rules/*.rego             rule ของ Stackable สำหรับ Trino (package trino) — copy จาก trino-operator@26.7.0
+#   rules/*.rego             rule ของ Stackable สำหรับ Trino (package trino) — copy จาก trino-operator@26.11.0
 #                            tests/templates/kuttl/opa-authorization/trino_rules/trino/ — ห้ามแก้, อัปเดตตาม release
 #   trino_policies.rego      สิทธิ์ของเรา (package trino_policies) — แก้ไฟล์นี้เวลาเปลี่ยนสิทธิ์
 # ConfigMap ที่ติด label opa.stackable.tech/bundle ถูก bundle-builder ของ OPA โหลดเอง (ไม่ต้อง restart)

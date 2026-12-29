@@ -1,4 +1,4 @@
-# Apache Superset 6.1.0 (Stackable 26.7.0) — dashboard + SQL Lab — PoC
+# Apache Superset 6.1.0 (Stackable 26.11.0) — dashboard + SQL Lab — PoC
 #
 #   ผู้ใช้ ──HTTPS──▶ Traefik (superset.172.19.10.62.sslip.io) ──HTTP :8088──▶ superset-node
 #                                                                   ├─ OIDC ──▶ Keycloak (client superset)

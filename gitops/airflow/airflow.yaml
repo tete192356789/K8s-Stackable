@@ -1,4 +1,4 @@
-# Apache Airflow 3.2.2 (Stackable 26.7.0) — ตั้งเวลารันงาน (ETL) — PoC
+# Apache Airflow 3.2.2 (Stackable 26.11.0) — ตั้งเวลารันงาน (ETL) — PoC
 #
 #   ผู้ใช้ ──HTTPS──▶ Traefik (airflow.172.19.10.62.sslip.io) ──HTTP :8080──▶ airflow-webserver ──OIDC──▶ Keycloak
 #   airflow-scheduler (+ dag-processor ในตัว) ── git-sync: dags/ จาก repo นี้ (ดึงทุก 30 วินาที)

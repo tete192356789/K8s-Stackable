@@ -1,4 +1,4 @@
-# Trino 481 (Stackable 26.7.0) — PoC
+# Trino 481 (Stackable 26.11.0) — PoC
 #   coordinator 1 + worker 1
 #   client ใช้ HTTPS :8443 (TLS ค่าเริ่มต้นของ operator, cert จาก SecretClass tls ของ secret-operator)
 #   ไม่ปิด TLS เพราะ (1) authentication บังคับต้องมี TLS (2) serverSecretClass: null ไม่รอดผ่าน Argo CD
