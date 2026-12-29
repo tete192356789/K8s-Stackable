@@ -1,4 +1,4 @@
-# Apache Airflow 3.2.2 (Stackable 26.11.0) — ตั้งเวลารันงาน (ETL) — PoC
+# Apache Airflow 3.3.2 (Stackable 26.11.0) — ตั้งเวลารันงาน (ETL) — PoC
 #
 #   ผู้ใช้ ──HTTPS──▶ Traefik (airflow.172.19.10.62.sslip.io) ──HTTP :8080──▶ airflow-webserver ──OIDC──▶ Keycloak
 #   airflow-scheduler (+ dag-processor ในตัว) ── git-sync: dags/ จาก repo นี้ (ดึงทุก 30 วินาที)
@@ -19,7 +19,7 @@ spec:
     reconciliationPaused: false     # true = operator ไม่แตะ stacklet นี้ (ใช้ตอนอัปเกรด SDP)
     stopped: false                 # true = scale เป็น 0 (ใช้ตอน restore database)
   image:
-    productVersion: 3.2.2
+    productVersion: 3.3.2
   clusterConfig:
     loadExamples: false
     credentialsSecretName: airflow-admin        # adminUser.* — admin ภายใน (หน้า login เปิดแค่ OIDC)

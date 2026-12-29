@@ -1,4 +1,4 @@
-# wave 56: Airflow 3.2.2 (namespace data-platform) — ใช้ pg-platform (10), Trino (40), Keycloak (50)
+# wave 56: Airflow 3.3.2 (namespace data-platform) — ใช้ pg-platform (10), Trino (40), Keycloak (50)
 # ต้องมีก่อน: OpenBao secret/postgres/airflow, secret/airflow/admin, secret/keycloak/clients (airflow),
 #            secret/trino/users (airflow), secret/seaweedfs/s3-admin — ดู docs/install/15-airflow.md
 # DAG อยู่ที่ dags/ ของ repo นี้ (git-sync ดึงเอง ไม่ต้องผ่าน Argo CD)
