@@ -18,6 +18,9 @@ spec:
   image:
     productVersion: 6.1.0
   clusterConfig:
+    clusterOperation:
+      reconciliationPaused: true     # true = operator ไม่แตะ stacklet นี้ (ใช้ตอนอัปเกรด SDP)
+      stopped: false                 # true = scale เป็น 0 (ใช้ตอน restore database)
     credentialsSecret: superset-admin           # adminUser.* — admin ภายใน (ใช้ไม่ได้ผ่านหน้า login เพราะเปิดแค่ OIDC)
     metadataDatabase:
       postgresql:

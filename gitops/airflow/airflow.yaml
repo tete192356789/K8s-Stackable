@@ -15,6 +15,9 @@ metadata:
   name: airflow
   namespace: data-platform
 spec:
+  clusterOperation:
+    reconciliationPaused: true     # true = operator ไม่แตะ stacklet นี้ (ใช้ตอนอัปเกรด SDP)
+    stopped: false                 # true = scale เป็น 0 (ใช้ตอน restore database)
   image:
     productVersion: 3.2.2
   clusterConfig:
