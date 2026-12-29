@@ -54,6 +54,10 @@ The install guides under `docs/install/` are written in Thai.
 
 - [End-to-end test](docs/test/e2e-test.md) (Thai): Airflow → Trino/OPA → Iceberg → Superset, with access checks per Keycloak group and Grafana/Loki checks. Uses the `sales_pipeline` DAG.
 
+## Upgrades
+
+- [Stackable 26.7 → 26.11](docs/upgrade/stackable-26.7-to-26.11.md) (Thai): phased upgrade and rollback playbook, with one patch per phase in `docs/upgrade/sdp-26.11/`.
+
 ## Design notes
 
 - [Iceberg catalog: Hive Metastore 4 vs Spark / PyIceberg](docs/design/iceberg-catalog-hive4.md) (Thai). Hive Metastore 4.0.1+ breaks Iceberg `HiveCatalog` clients (Spark, PyIceberg). This note covers the options: Hive 4.0.0, two metastores, or an Iceberg REST catalog.
