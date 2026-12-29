@@ -1,4 +1,4 @@
-# Hive Metastore 4.2.0 (Stackable 26.11.0) + Iceberg REST Catalog API ในตัว
+# Hive Metastore 4.2.1 (Stackable 26.11.0) + Iceberg REST Catalog API ในตัว
 #   Thrift :9083 → Service hive-metastore (operator สร้างให้) — Trino ใช้ทางนี้
 #   REST   :9001 → Service hive-iceberg-rest (สร้างเองด้านล่าง) — Spark / PyIceberg ใช้ทางนี้
 # เหตุผล: docs/design/iceberg-catalog-hive4.md (ทางเลือก E)
@@ -32,7 +32,7 @@ spec:
     reconciliationPaused: false     # true = operator ไม่แตะ stacklet นี้ (ใช้ตอนอัปเกรด SDP)
     stopped: false                 # true = scale เป็น 0 (ใช้ตอน restore database)
   image:
-    productVersion: 4.2.0
+    productVersion: 4.2.1
   clusterConfig:
     metadataDatabase:
       postgresql:
